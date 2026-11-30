@@ -1,0 +1,2 @@
+PROGRESS.md ও DECISIONS.md পড়ো। সংযুক্ত zip আছে। ২১টা পেজ সবই Kotlin-এ লেখা হয়েছে (শেষ ধাপ Step 26: zakatresult, zakathistory)। এখানে Kotlin toolchain নেই, তাই কম্পাইল করা হয়নি: Android Studio-তে বিল্ড করে এরর থাকলে পাঠাও, আগে সেগুলো ঠিক করো।
+এরপর বাকি কাজ: PROGRESS.md-এর "Still open / STILL OPEN / TODO / APPROXIMATED" তালিকা (যেমন নোটিফিকেশনের ছোট আইকন, Home লোডিং রিং, ফন্ট/লেআউট মিলিয়ে দেখা), আর HTML-এর সাথে স্ক্রিনশট তুলনা।

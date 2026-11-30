@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: neither cloud backup nor a phone-to-phone transfer takes the mosque page's saved search area along -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="mosque_cache.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="mosque_cache.xml" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,800 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quran Search</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_quran">Quran</string>
+    <string name="nav_prayer">Prayer</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_profile">Profile</string>
+    <string name="next_prayer">Next prayer</string>
+    <string name="time_left">Time left</string>
+    <string name="search_hint">Search surah, ayah, para or word</string>
+    <string name="search_cd">Search surah, ayah, para or word</string>
+    <string name="search_clear">Clear text</string>
+    <string name="search_voice_cd">Voice search</string>
+    <string name="chip_surah">Surah</string>
+    <string name="chip_ayah">Ayah</string>
+    <string name="chip_para">Para</string>
+    <string name="chip_word">Word</string>
+    <string name="last_read">Last read</string>
+    <string name="quick_access">Quick access</string>
+    <string name="tile_quran">Quran</string>
+    <string name="tile_prayer">Prayer times</string>
+    <string name="tile_qibla">Qibla</string>
+    <string name="tile_adhan">Adhan</string>
+    <string name="tile_mosque">Mosques</string>
+    <string name="tile_dua">Duas</string>
+    <string name="tile_tasbeeh">Tasbeeh</string>
+    <string name="tile_settings">Settings</string>
+    <string name="tile_audio">Quran audio</string>
+    <string name="tile_names">99 Names</string>
+    <string name="tile_zakat">Zakat</string>
+    <string name="player_title">Holy Quran recitation</string>
+    <string name="title_prayer">Prayer times</string>
+    <string name="pp_location">Location</string>
+    <string name="pp_method">Method</string>
+    <string name="pp_adhan">Adhan</string>
+    <string name="pp_iqama_title">Iqama (tap to change the delay)</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_settings">Settings</string>
+    <!-- Settings screen -->
+    <string name="title_settings">Settings</string>
+    <string name="st_version">Version 1.0.0</string>
+    <string name="st_group_prayer">Prayer</string>
+    <string name="st_group_display">Display</string>
+    <string name="st_group_more">More options</string>
+    <string name="st_location">Location</string>
+    <string name="st_location_sub">City and GPS location</string>
+    <string name="st_method">Prayer time method</string>
+    <string name="st_method_sub">Calculation method</string>
+    <string name="st_asr">Asr calculation</string>
+    <string name="st_asr_sub">Standard or Hanafi shadow length</string>
+    <string name="st_adhan">Adhan alerts</string>
+    <string name="st_adhan_sub">Adhan and prayer reminders</string>
+    <string name="st_appearance">Appearance</string>
+    <string name="st_appearance_sub">Light, dark or follow the device</string>
+    <string name="st_size">Font size</string>
+    <string name="st_size_sub">Reading text size</string>
+    <string name="st_privacy">Privacy and security</string>
+    <string name="st_privacy_sub">How your data is stored</string>
+    <string name="st_share">Share the app</string>
+    <string name="st_share_sub">Send the app link to others</string>
+    <string name="toast_finding_location">Finding your location…</string>
+    <string name="toast_location_updated">Prayer times updated for your location</string>
+    <string name="toast_location_denied">Location permission was not granted. Allow location access in your phone settings, then try again.</string>
+    <string name="toast_tz_mismatch">Warning: the device time zone does not match this location, so prayer times may look wrong</string>
+    <string name="share_chooser">Share the app</string>
+    <string name="share_text">Quran Search: https://play.google.com/store/apps/details?id=com.islamic.sangi</string>
+    <!-- Adhan page -->
+    <string name="title_adhan">Adhan</string>
+    <string name="ad_banner_title">Adhan — the call to prayer</string>
+    <string name="ad_banner_sub">Prayer alerts, sound and reminders</string>
+    <string name="ad_warn_title">Notifications are off</string>
+    <string name="ad_warn_blocked">Notifications are turned off. To get prayer alerts, allow notifications for this app in your phone settings.</string>
+    <string name="ad_group_notifications">Prayer notifications</string>
+    <string name="ad_group_each">Alert for each prayer</string>
+    <string name="ad_enable">Turn on Adhan</string>
+    <string name="ad_enable_sub">Alerts and plays the sound while the app is open</string>
+    <string name="ad_sound">Notification sound</string>
+    <string name="ad_sound_sub">Choose a sound and listen to it</string>
+    <string name="ad_remind">Prayer time reminder</string>
+    <string name="ad_remind_sub">Remind me before each prayer</string>
+    <string name="ad_lead">Reminder time</string>
+    <string name="ad_lead_sub">How early the reminder comes</string>
+    <string name="ad_vibrate">Vibration</string>
+    <string name="ad_vibrate_sub">Vibrate with the notification</string>
+    <string name="ad_vibrate_unsupported">Not supported on this device</string>
+    <string name="ad_test">Test alert</string>
+    <string name="ad_test_sub">Check the notification, sound and vibration</string>
+    <string name="ad_adhan_on">Adhan on</string>
+    <string name="ad_off">Off</string>
+    <string name="ad_sunrise">Sunrise</string>
+    <string name="ad_sunrise_sub">End of Fajr time</string>
+    <string name="ad_lock_adhan">Turn on Adhan first</string>
+    <string name="ad_lock_remind">Turn on the prayer time reminder first</string>
+    <string name="ad_lock_vibrate">Vibration is not supported on this device</string>
+    <string name="ad_perm_denied">Notification permission was not granted</string>
+    <string name="ad_perm_blocked">Notifications are turned off in the phone settings</string>
+    <!-- Adhan: Stop bar + test sound toast -->
+    <string name="ad_stop">Stop Adhan</string>
+    <string name="ad_playing_toast">Adhan is playing — tap “Stop Adhan” on the Adhan page to stop it</string>
+    <!-- Quran (#quran) -->
+    <string name="title_quran">Quran</string>
+    <string name="qr_hero_title">Search the Quran</string>
+    <string name="qr_hero_sub">Any ayah with English translation and references, offline.</string>
+    <string name="qr_search_hint">Search surah, ayah, para or word</string>
+    <string name="qr_search_hint_juz">Type a para number or surah name</string>
+    <string name="qr_search_hint_bm">Type a surah name or number</string>
+    <string name="qr_search_hint_word">Search a word in the Quran</string>
+    <string name="qr_history_title">Recent searches</string>
+    <string name="qr_history_clear">Clear</string>
+    <string name="qr_history_clear_cd">Clear recent searches</string>
+    <string name="qr_tab_surah">Surah</string>
+    <string name="qr_tab_juz">Juz / Para</string>
+    <string name="qr_tab_bm">Bookmarks</string>
+    <string name="qr_tab_word">Word</string>
+    <string name="qr_empty_match">Nothing matched your search.</string>
+    <string name="qr_loading">Loading…</string>
+    <string name="qr_search_cd">Search the Quran</string>
+    <string name="qr_empty_bm">No ayah saved yet. Open a surah and tap the bookmark icon on an ayah.</string>
+    <string name="qr_w_ar">Arabic word</string>
+    <string name="qr_w_bn">Bengali word</string>
+    <string name="qr_w_en">English word</string>
+    <string name="qr_w_freq">Most frequent</string>
+    <string name="qr_w_alpha">Alphabetical</string>
+    <string name="qr_note">The full Quran with English translation is available offline.</string>
+    <!-- Notifications inbox (#notifications) -->
+    <string name="title_notifications">Notifications</string>
+    <string name="nt_empty">No new notifications</string>
+    <string name="nt_empty_sub">Prayer alerts will appear here</string>
+    <string name="nt_clear">Clear all</string>
+    <!-- Notification Sound (#adhansound) -->
+    <string name="title_adhansound">Notification sound</string>
+    <string name="snd_hint">Tap to choose a sound and listen to it.</string>
+    <string name="snd_adhan">Adhan</string>
+    <string name="snd_adhan_sub">The adhan inside the app, no internet needed</string>
+    <string name="snd_default">Soft bell</string>
+    <string name="snd_default_sub">Four gentle notes</string>
+    <string name="snd_bell">Bell</string>
+    <string name="snd_bell_sub">One long bell tone</string>
+    <string name="snd_custom">My adhan file</string>
+    <string name="snd_custom_sub">Tap to choose an audio file</string>
+    <string name="snd_saved_file">Saved audio file</string>
+    <string name="snd_silent">Silent</string>
+    <string name="snd_silent_sub">Notification only, no sound</string>
+    <string name="snd_pick">Choose an audio file…</string>
+    <string name="snd_pick_sub">MP3, M4A or WAV from this device, up to 15 MB</string>
+    <string name="snd_too_big">Choose a file smaller than 15 MB</string>
+    <string name="snd_not_audio">Please choose an audio file</string>
+    <string name="snd_save_failed">The file could not be saved on this device</string>
+
+    <!-- Quran reader (#quranread) -->
+    <string name="title_quranread">Read surah</string>
+    <string name="rd_prev">‹ Previous</string>
+    <string name="rd_all">All surahs</string>
+    <string name="rd_back_search">← Back to search</string>
+    <string name="rd_next">Next ›</string>
+    <string name="rd_mark">Mark last read here</string>
+    <string name="rd_tafsir">Tafsir</string>
+    <string name="rd_bookmark">Bookmark</string>
+    <string name="rd_marked">Last read marked</string>
+    <string name="rd_bm_added">Bookmark added</string>
+    <string name="rd_bm_removed">Bookmark removed</string>
+    <string name="rd_tf_head">Short tafsir</string>
+    <string name="rd_tf_loading">Loading…</string>
+    <string name="rd_tf_failed">The tafsir could not be loaded.</string>
+    <!-- Quran Audio (#audio) -->
+    <string name="title_audio">Quran audio</string>
+    <string name="aq_select_reciter">Choose a reciter</string>
+    <string name="aq_surah_list">Surah list</string>
+    <string name="aq_see_all">See all</string>
+    <string name="aq_show_less">Show less</string>
+    <string name="cd_aq_play">Play</string>
+    <string name="cd_aq_pause">Pause</string>
+    <string name="cd_aq_open_file">Open audio file</string>
+    <string name="aq_now_playing">Now playing</string>
+    <string name="aq_cant_play">Can\'t play</string>
+    <string name="aq_selected">Selected surah</string>
+    <string name="cd_aq_prev">Previous surah</string>
+    <string name="cd_aq_next">Next surah</string>
+    <string name="cd_aq_repeat">Repeat</string>
+    <string name="cd_aq_seek">Change position</string>
+    <string name="aq_close">Close</string>
+    <!-- Bookmarks (#bookmarks) -->
+    <string name="title_bookmarks">Bookmarks</string>
+    <string name="bm_banner_title">Saved ayahs and readings</string>
+    <string name="bm_banner_sub">Everything you bookmarked, in one place</string>
+    <plurals name="bm_count">
+        <item quantity="one">%1$s bookmark</item>
+        <item quantity="other">%1$s bookmarks</item>
+    </plurals>
+    <string name="bm_newest">Newest first</string>
+    <string name="bm_oldest">Oldest first</string>
+    <string name="bm_clear">Clear all</string>
+    <string name="bm_row_sub">Quran reading bookmark</string>
+    <string name="bm_row_sub_dua">Saved dua</string>
+    <string name="bm_empty">No bookmarks yet. Tap the bookmark icon on an ayah or dua to save it here.</string>
+    <string name="bm_browse">Browse the Quran</string>
+    <string name="bm_removed">Bookmark removed</string>
+    <string name="bm_all_removed">All bookmarks removed</string>
+    <string name="bm_undo">Undo</string>
+    <string name="cd_bm_remove">Remove bookmark</string>
+    <string name="rd_back_bm">← Back to bookmarks</string>
+    <!-- 99 Names (#names) -->
+    <string name="title_names">Asmaul Husna</string>
+    <string name="nm_banner_title">The 99 names of Allah</string>
+    <string name="nm_banner_sub">الأسماء الحسنى · Tap a name once you have learned it</string>
+    <string name="nm_search_hint">Search a name or meaning…</string>
+    <string name="nm_search_cd">Search names</string>
+    <string name="nm_all">All</string>
+    <string name="nm_learned">Learned</string>
+    <string name="nm_left">Left</string>
+    <string name="nm_reset">Reset</string>
+    <string name="nm_confirm">Sure?</string>
+    <string name="nm_no_match">Nothing found.</string>
+    <string name="nm_undo">Undo</string>
+
+    <!-- Qibla page (#qibla) -->
+    <string name="title_qibla">Qibla</string>
+    <string name="qb_calibrate">Calibrate</string>
+    <string name="qb_label_qibla">Qibla</string>
+    <string name="qb_lat">Latitude</string>
+    <string name="qb_lon">Longitude</string>
+    <string name="qb_accuracy">Accuracy</string>
+    <string name="qb_sensor_label">Sensor</string>
+    <string name="qb_dir_current">Current direction</string>
+    <string name="qb_guide_idle">Turn on location</string>
+    <string name="qb_guide_bearing">Qibla %1$s°</string>
+    <string name="qb_guide_aligned">Qibla found</string>
+    <string name="qb_guide_right">Turn right %1$s°</string>
+    <string name="qb_guide_left">Turn left %1$s°</string>
+    <string name="qb_status_idle">Allow location permission to find the Qibla direction from where you are.</string>
+    <string name="qb_status_nohead">The Qibla direction is calculated. The compass sensor has not given a heading yet.</string>
+    <string name="qb_status_noreading">Your Qibla direction is calculated, but no compass heading is coming in. Check the device sensor support.</string>
+    <string name="qb_status_aligned">Qibla found. Your phone is now pointing toward the Kaaba.</string>
+    <string name="qb_status_live">Turn your phone until the golden Kaaba lines up with the marker at the top. A phone compass is magnetic, so a small difference is possible.</string>
+    <string name="qb_sensor_unavailable">Unavailable</string>
+    <string name="qb_sensor_noreading">No reading</string>
+    <string name="qb_sensor_active">Active</string>
+    <string name="qb_sensor_waiting">Waiting…</string>
+    <string name="qb_sensor_off">Inactive</string>
+    <string name="qb_acc_nosensor">This device has no orientation sensor</string>
+    <string name="qb_acc_check">The sensor is not giving data, try moving the phone</string>
+    <string name="qb_acc_absolute">North-based heading</string>
+    <string name="qb_acc_waiting">Waiting for sensor data</string>
+    <string name="qb_acc_none">Not available</string>
+    <string name="qb_btn_requesting">Asking for permission…</string>
+    <string name="qb_btn_refresh">Refresh location</string>
+    <string name="qb_btn_enable">Use my location</string>
+    <string name="qb_note_saved">A live location was not available, so the Qibla is shown for your saved location: %1$s.</string>
+    <string name="qb_note_calibrate">Calibration tip: slowly move the phone in a figure 8, and stay away from magnets, metal objects and magnetic phone cases.</string>
+    <string name="qb_acc_low">Calibration needed</string>
+    <string name="qb_card_n">N</string>
+    <string name="qb_card_e">E</string>
+    <string name="qb_card_s">S</string>
+    <string name="qb_card_w">W</string>
+    <string name="qb_note_saved_entry">Showing the Qibla for your saved location: %1$s. Tap the button for a live location.</string>
+    <string name="qb_place_default">Dhaka (default)</string>
+    <string name="qb_note_gpsoff">Phone location is switched off, so the Qibla is shown for %1$s. Turn on location and tap the button.</string>
+    <string name="qb_note_noperm">Location permission is off, so the Qibla is shown for %1$s. Tap the button to allow it.</string>
+    <string name="qb_note_default">Your location is not set, so the Qibla is shown for %1$s. Allow location to get your real direction.</string>
+    <string-array name="qb_points">
+        <item>North</item>
+        <item>North-east</item>
+        <item>East</item>
+        <item>South-east</item>
+        <item>South</item>
+        <item>South-west</item>
+        <item>West</item>
+        <item>North-west</item>
+    </string-array>
+
+    <!-- Profile page (#profile) -->
+    <string name="title_profile">Profile</string>
+    <string name="pf_guest">Guest user</string>
+    <string name="pf_guest_sub">Your bookmarks and settings stay only on this phone</string>
+    <string name="pf_group_personal">Personal</string>
+    <string name="pf_progress">Reading progress</string>
+    <string name="pf_bookmarks">Saved bookmarks</string>
+    <string name="pf_bookmarks_sub">Your saved ayahs and duas</string>
+    <string name="pf_settings">App settings</string>
+    <string name="pf_settings_sub">Location, Adhan alerts and more</string>
+    <string name="title_mosque">Mosques</string>
+    <string name="mq_banner_title">Nearby mosques</string>
+    <string name="mq_banner_sub">Find mosques around you</string>
+    <string name="mq_search_hint">Type an area name...</string>
+    <string name="mq_search_cd">Type an area name to find mosques</string>
+    <string name="mq_jame">Jame mosque</string>
+    <string name="mq_eidgah">Eidgah</string>
+    <string name="mq_map_ph">The map will appear here. Tap the button below or type an area name to search.</string>
+    <string name="mq_near">Find nearby mosques</string>
+    <string name="mq_locating">Finding location…</string>
+    <string name="mq_open_maps">Open in Google Maps</string>
+    <string name="mq_map_cd">Mosque map</string>
+    <string name="mq_zoom_in">Zoom in</string>
+    <string name="mq_zoom_out">Zoom out</string>
+    <string name="mq_lock_map">Lock the map, so you can scroll the page with your finger on the map</string>
+    <string name="mq_unlock_map">Unlock the map</string>
+    <string name="mq_row_cd">Show on map</string>
+    <string name="mq_attr">© OpenStreetMap contributors</string>
+    <string name="mq_tiles_error">Map images could not be loaded: %1$s</string>
+    <string name="mq_retry">Tap to try again.</string>
+    <string name="mq_unnamed">Unnamed mosque</string>
+    <string name="mq_perm_denied">Location permission was not granted. Type an area name to search.</string>
+    <string name="mq_perm_blocked">Location permission is off. Tap \"Find nearby mosques\" and allow it in settings, or type an area name to search.</string>
+    <string name="mq_loc_failed">Location was not found. Check that GPS is on.</string>
+    <string name="mq_loc_off">The phone location is off. Turn it on and try again.</string>
+    <string name="mq_loc_coarse">Only approximate location is allowed, so a place could not be found. Allow precise location, or type an area name to search.</string>
+    <string name="mq_open_loc_settings">Open location settings</string>
+    <string name="mq_enter_query">Type an area name</string>
+    <string name="mq_busy">The previous search is still running, please wait a moment</string>
+    <string name="mq_geocoding">Finding the area…</string>
+    <string name="mq_geo_none">No place was found with this name. Try writing it another way.</string>
+    <string name="mq_geo_fail">The area could not be searched: %1$s</string>
+    <string name="mq_searching">Finding mosques…</string>
+    <string name="mq_search_fail">Mosque data could not be loaded: %1$s</string>
+    <string name="mq_cached">%1$s Showing a saved list (%2$s).</string>
+    <string name="mq_empty">No mosque was found nearby.</string>
+    <string name="mq_empty_filter">No mosque of this type was found.</string>
+    <plurals name="mq_found">
+        <item quantity="one">%1$s mosque found</item>
+        <item quantity="other">%1$s mosques found</item>
+    </plurals>
+    <string name="mq_dist_m">%1$s m</string>
+    <string name="mq_dist_km">%1$s km</string>
+    <string name="mq_no_app">No browser or map app was found to open this link.</string>
+    <string name="err_offline">No internet connection (check Wi-Fi or mobile data, and the app\'s network permission).</string>
+    <string name="err_dns">The server address could not be found (internet or DNS problem).</string>
+    <string name="err_timeout">The server did not respond in time.</string>
+    <string name="err_connect">Could not connect to the server.</string>
+    <string name="err_busy">The server is busy (too many requests). Try again in a moment.</string>
+    <string name="err_blocked">The server blocked the request.</string>
+    <string name="err_server">The server is having a problem.</string>
+    <string name="err_http">The server returned an error (code %1$d).</string>
+    <string name="err_ssl">A secure connection could not be made (check that the phone date and time are correct).</string>
+    <string name="err_reply">The server reply could not be understood (it may be a Wi-Fi login page).</string>
+    <string name="err_other">Unknown network problem.</string>
+    <string name="mq_directions">Directions</string>
+    <string name="mq_note">The map shows inside the app (OpenStreetMap). Location permission is needed only to find nearby mosques; searching by area name does not need it. When you search, that place\'s coordinates go to the OpenStreetMap Overpass and Nominatim servers. The data comes from OpenStreetMap, so some mosques may be missing from the list.</string>
+    <string name="title_dua">Duas</string>
+    <string name="du_banner_title">Duas for every need</string>
+    <string name="du_banner_sub">Turn to Allah in every moment</string>
+    <string name="du_cat_daily">Daily life</string>
+    <string name="du_cat_protection">Protection</string>
+    <string name="du_cat_worship">Worship</string>
+    <string name="du_cat_forgiveness">Forgiveness</string>
+    <string name="title_duaread">Dua</string>
+    <string name="du_prev">‹ Previous dua</string>
+    <string name="du_next">Next dua ›</string>
+    <string name="du_all">All duas</string>
+    <string name="du_meaning">"Meaning: "</string>
+    <string name="du_bm_saved">Bookmark saved</string>
+    <string name="du_bm_removed">Bookmark removed</string>
+    <!-- Tasbeeh -->
+    <string name="title_tasbeeh">Tasbeeh</string>
+    <string name="ts_taps">taps</string>
+    <string name="ts_tap">TAP</string>
+    <string name="ts_tap_cd">Tap to count</string>
+    <string name="ts_undo_cd">Undo one count</string>
+    <string name="ts_dhikr_next_cd">Next dhikr</string>
+    <string name="ts_dhikr_prev_cd">Previous dhikr</string>
+    <string name="ts_settings_cd">Tasbeeh settings</string>
+    <string name="ts_msg_begin">Tap to begin your dhikr.</string>
+    <string name="ts_msg_going">Keep going, you are doing great.</string>
+    <string name="ts_goal_done">Daily goal complete, MashaAllah!</string>
+    <string name="ts_progress">Today\'s progress</string>
+    <string name="ts_goal_row">Dhikr goal</string>
+    <string name="ts_goal_label">Daily goal:</string>
+    <string name="ts_sheet_title">Tasbeeh settings</string>
+    <string name="ts_dhikr_title">Dhikr</string>
+    <string name="ts_goal_title">Daily goal</string>
+    <string name="ts_vibrate_title">Vibration</string>
+    <string name="ts_volume_title">Count with volume buttons</string>
+    <string name="ts_on">On</string>
+    <string name="ts_off">Off</string>
+    <string name="ts_reset">Reset count</string>
+    <string name="ts_reset_confirm">Tap again to confirm</string>
+    <string name="ts_done">Done</string>
+    <string-array name="ts_dhikr">
+        <item>Subhanallah</item>
+        <item>Alhamdulillah</item>
+        <item>Allahu Akbar</item>
+        <item>La ilaha illallah</item>
+        <item>Astaghfirullah</item>
+    </string-array>
+    <string-array name="ts_dhikr_ar">
+        <item>سُبْحَانَ اللَّهِ</item>
+        <item>الْحَمْدُ لِلَّهِ</item>
+        <item>اللَّهُ أَكْبَرُ</item>
+        <item>لَا إِلَٰهَ إِلَّا اللَّهُ</item>
+        <item>أَسْتَغْفِرُ اللَّهَ</item>
+    </string-array>
+    <string-array name="ts_dhikr_mean">
+        <item>Allah is pure and glorious</item>
+        <item>All praise is for Allah</item>
+        <item>Allah is the Greatest</item>
+        <item>There is no god but Allah</item>
+        <item>I seek forgiveness from Allah</item>
+    </string-array>
+    <!-- ভয়েস সার্চ (HTML vsSheet) -->
+    <string name="vs_title">Voice search</string>
+    <string name="vs_close">Close</string>
+    <string name="vs_mic">Start or stop speaking</string>
+    <string name="vs_go">Search</string>
+    <string name="vs_input_ph">Or type here</string>
+    <string name="vs_text_ph">What you say will appear here</string>
+    <string name="vs_idle">Tap the mic and speak</string>
+    <string name="vs_listen">Listening… speak</string>
+    <string name="vs_search">Taking you to the Quran…</string>
+    <string name="vs_process">Processing…</string>
+    <string name="vs_busy">The mic is still closing. Tap again in a moment.</string>
+    <string name="vs_cancel">Cancel</string>
+    <string name="vs_settings">Go to settings</string>
+    <string name="vs_alts">Other ways it heard:</string>
+    <string name="vs_nosup">Voice does not work on this device. Type below to search.</string>
+    <string name="vs_denied">Microphone permission was not granted. Allow it in settings or type below to search.</string>
+    <string name="vs_nospeech">Nothing was heard. Tap the mic again.</string>
+    <string name="vs_audio">The microphone was not found.</string>
+    <string name="vs_network">Voice needs an internet connection. You can also type below to search.</string>
+    <string name="vs_lang">This language is not supported on this device.</string>
+    <string name="vs_fail">Voice could not be started. Type below to search.</string>
+    <string name="vs_tip1">Ayatul Kursi</string>
+    <string name="vs_tip2">Surah Yasin</string>
+    <string name="vs_tip3">Salah</string>
+    <string name="vs_tip4">Patience</string>
+    <!-- Home player: toasts, TalkBack labels, surah title -->
+    <string name="player_surah_fmt">Surah %1$s</string>
+    <string name="toast_fav_added">Added to favorites</string>
+    <string name="toast_fav_removed">Removed from favorites</string>
+    <string name="toast_bm_saved">Bookmark saved</string>
+    <string name="toast_bm_removed">Bookmark removed</string>
+    <string name="cd_on">On</string>
+    <string name="cd_off">Off</string>
+    <string name="cd_hp_play">Play</string>
+    <string name="cd_hp_pause">Pause</string>
+    <string name="cd_hp_loading">Loading</string>
+    <string name="cd_hp_shuffle">Shuffle</string>
+    <string name="cd_hp_repeat">Repeat</string>
+    <string name="cd_hp_favorite">Favorites</string>
+    <string name="cd_hp_bookmark">Bookmark</string>
+    <string name="cd_hp_speed">Speed</string>
+    <string name="cd_hp_seek">Recitation position</string>
+
+    <!-- Privacy & Security page (HTML #about) -->
+    <string name="title_about">Privacy and security</string>
+    <string name="ab_g_data">Your data</string>
+    <string name="ab_data_1">Bookmarks, settings, tasbeeh and zakat calculations are stored only on this device. The app has no server or account of its own.</string>
+    <string name="ab_data_2">Prayer times and Qibla are calculated on the device. Your location is not sent anywhere for this calculation.</string>
+    <string name="ab_g_net">When data goes over the internet</string>
+    <string name="ab_net_mosque_l">Finding mosques:</string>
+    <string name="ab_net_mosque">The coordinates of your location go to the Overpass server (OpenStreetMap data). If you search by area name, that name goes to Nominatim.</string>
+    <string name="ab_net_map_l">Map:</string>
+    <string name="ab_net_map">The map pictures load directly from tile.openstreetmap.org. No third-party script is used.</string>
+    <string name="ab_net_audio_l">Quran audio:</string>
+    <string name="ab_net_audio">It streams from the mp3quran.net servers, and the list of reciters also comes from there.</string>
+    <string name="ab_net_ip">These servers can naturally see your IP address.</string>
+    <string name="ab_g_credit">Credits</string>
+    <string name="ab_cr_osm_pre">"Map data © "</string>
+    <string name="ab_cr_osm_link">OpenStreetMap contributors</string>
+    <string name="ab_cr_osm_post">" (ODbL)."</string>
+    <string name="ab_cr_audio_pre">"Quran audio: "</string>
+    <string name="ab_cr_audio_link">mp3quran.net</string>
+    <string name="ab_cr_audio_post">.</string>
+    <string name="ab_cr_en_tr">English translation: Saheeh International (Tanzil.net).</string>
+    <string name="ab_cr_en_tf">English tafsir: Al-Mukhtasar (Abridged Explanation of the Quran).</string>
+    <string name="ab_g_prayer">About prayer times</string>
+    <string name="ab_prayer">Prayer times are determined by mathematical calculation. To be safe, compare them with your local mosque or Islamic Foundation timetable; a difference of a few minutes is possible.</string>
+
+    <!-- Zakat page titles -->
+    <string name="title_zakat">Zakat</string>
+    <string name="title_zakatresult">Zakat result</string>
+    <string name="title_zakathistory">Zakat history</string>
+
+    <!-- Language names: always written in their own language, never translated -->
+    <string name="lang_bn" translatable="false">বাংলা</string>
+    <string name="lang_en" translatable="false">English</string>
+
+    <!-- Step 1: language setting, Settings page values, shared date / prayer-name lists -->
+    <string name="st_language">Language</string>
+    <string name="st_language_sub">Bengali or English</string>
+    <string name="st_asr_auto">Automatic (by method)</string>
+    <string name="st_asr_shafi">Standard (Shafi\'i)</string>
+    <string name="st_asr_hanafi">Hanafi (later Asr)</string>
+    <string name="st_theme_light">Light mode</string>
+    <string name="st_theme_dark">Dark mode</string>
+    <string name="st_theme_auto">Auto (follow the device)</string>
+    <string name="st_size_small">Small</string>
+    <string name="st_size_medium">Medium</string>
+    <string name="st_size_large">Large</string>
+    <string name="common_on">On</string>
+    <string name="common_off">Off</string>
+    <string name="pm_karachi_short">Karachi</string>
+    <string name="pm_karachi_full">Karachi (Univ. of Islamic Sciences)</string>
+    <string name="pm_dhaka_default">Dhaka (default)</string>
+    <string name="pr_today">Today</string>
+    <string name="pr_tomorrow">Tomorrow</string>
+    <string name="pr_min_fmt">+%1$s min</string>
+    <string name="pr_note_fmt">Calculated for %1$s · %2$s. Sunrise %3$s.</string>
+    <string name="pr_hijri_fmt">%1$s %2$s %3$s AH</string>
+    <string-array name="prayer_names">
+        <item>Fajr</item>
+        <item>Dhuhr</item>
+        <item>Asr</item>
+        <item>Maghrib</item>
+        <item>Isha</item>
+    </string-array>
+    <string-array name="cal_weekdays">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <string-array name="cal_weekdays_short">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+    <string-array name="cal_months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <string-array name="cal_months_short">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>May</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Aug</item>
+        <item>Sep</item>
+        <item>Oct</item>
+        <item>Nov</item>
+        <item>Dec</item>
+    </string-array>
+    <string-array name="cal_hijri_months">
+        <item>Muharram</item>
+        <item>Safar</item>
+        <item>Rabi\' al-Awwal</item>
+        <item>Rabi\' al-Thani</item>
+        <item>Jumada al-Awwal</item>
+        <item>Jumada al-Thani</item>
+        <item>Rajab</item>
+        <item>Sha\'ban</item>
+        <item>Ramadan</item>
+        <item>Shawwal</item>
+        <item>Dhu al-Qi\'dah</item>
+        <item>Dhu al-Hijjah</item>
+    </string-array>
+
+    <!-- Step 2: Home -->
+    <string name="home_last_start">Start reading · %1$s</string>
+    <string name="rd_last_fmt">Surah %1$s · Ayah %2$s</string>
+    <string name="rc_afasy">Mishary Rashid Alafasy</string>
+    <string name="rc_basit">Abdul Basit</string>
+    <string name="rc_ghamdi">Saad Al-Ghamdi</string>
+    <string name="rc_junaid">Taha Al-Junaid</string>
+
+    <!-- Step 3: Prayer alerts / notifications -->
+    <string name="ad_lead_fmt">%1$s min</string>
+    <string name="ad_playing">Adhan playing</string>
+    <string name="ch_alerts">Prayer alerts</string>
+    <string name="ch_alerts_silent">Prayer alerts (silent)</string>
+    <string name="ad_test_body">Prayer alerts are working · %1$s</string>
+    <string name="al_adhan_title">%1$s — Time to pray</string>
+    <string name="al_adhan_body">It is now time for %1$s prayer · %2$s</string>
+    <string name="al_missed_title">%1$s prayer time has started</string>
+    <string name="al_missed_body">Started at %1$s — the adhan did not play because the app was closed</string>
+    <string name="al_remind_title">%1$s prayer in %2$s</string>
+    <string name="al_remind_body">%1$s prayer · %2$s</string>
+
+    <!-- Step 8: Zakat -->
+    <string name="zk_calc_title">Zakat Calculator</string>
+    <string name="zk_money_fmt">%1$s BDT</string>
+    <string name="zk_gram_fmt">%1$s g</string>
+    <string name="zk_bhori_fmt">%1$s bhori</string>
+    <string name="zk_hint_taka">BDT</string>
+    <string name="zk_today_price">Today\'s price</string>
+    <string name="zk_delete">Delete</string>
+    <string name="zk_clear_all">Clear all</string>
+    <string name="zk_back_calc">Back to calculation</string>
+    <string name="zk_note">This is only a calculation aid. For your specific situation, consult a qualified scholar. Gold and silver prices are not fetched automatically.</string>
+    <string name="zk_hawl">Zakat becomes obligatory on wealth held for one lunar year (hawl). The app does not track this, so remember the hawl date yourself.</string>
+    <string name="zk_calculate">Calculate Zakat</string>
+    <string name="zk_hist_empty">No calculations saved yet.</string>
+    <string name="zk_hist_label">Saved calculations</string>
+    <string name="zk_hist_label_n">Saved calculations (%1$s)</string>
+    <string name="zk_hist_sub_fmt">%1$s · Net %2$s</string>
+    <string name="zk_hist_sub_nis_fmt">%1$s · Net %2$s · Nisab %3$s</string>
+    <string name="zk_nisab_std">Nisab standard</string>
+    <string name="zk_std_gold_opt">Gold (7.5 bhori)</string>
+    <string name="zk_std_silver_opt">Silver (52.5 bhori)</string>
+    <string name="zk_nisab_top_fmt">Nisab: %1$s</string>
+    <string name="zk_std_gold">gold</string>
+    <string name="zk_std_silver">silver</string>
+    <string name="zk_std_line_gold">Gold standard (7.5 bhori)</string>
+    <string name="zk_std_line_silver">Silver standard (52.5 bhori)</string>
+    <string name="zk_std_need_price_fmt">%1$s · Enter the price to find the nisab</string>
+    <string name="zk_pick_standard">Choose a standard to compare with the nisab</string>
+    <string name="zk_cat_cash">Cash</string>
+    <string name="zk_cat_cash_hint">Cash in hand, in a wallet or held by others.</string>
+    <string name="zk_cat_bank">Bank balance</string>
+    <string name="zk_cat_bank_hint">Total deposits in savings, current and FDR accounts.</string>
+    <string name="zk_cat_gold">Gold</string>
+    <string name="zk_cat_gold_hint">Jewellery, coins and bars. Enter weight and karat — we calculate the pure gold.</string>
+    <string name="zk_cat_silver">Silver</string>
+    <string name="zk_cat_silver_hint">Silver jewellery, coins, utensils and bars.</string>
+    <string name="zk_cat_stock">Business inventory</string>
+    <string name="zk_cat_stock_hint">Current market value of goods held for sale.</string>
+    <string name="zk_cat_owed">Money owed to you</string>
+    <string name="zk_cat_owed_hint">Loans you expect to get back.</string>
+    <string name="zk_cat_shares">Shares &amp; funds</string>
+    <string name="zk_cat_shares_hint">Current value of shares and mutual funds.</string>
+    <string name="zk_cat_crypto">Crypto</string>
+    <string name="zk_cat_crypto_hint">Current market value of cryptocurrency.</string>
+    <string name="zk_cat_other">Other assets</string>
+    <string name="zk_cat_other_hint">Any other zakatable asset.</string>
+    <string name="zk_cat_debt">Debts &amp; bills</string>
+    <string name="zk_cat_debt_hint">Debts and bills that are payable now.</string>
+    <string name="zk_cat_price">Prices &amp; nisab</string>
+    <string name="zk_cat_price_hint">Enter today\'s gold and silver prices. They are remembered once entered.</string>
+    <string name="zk_item_fmt">Item %1$s</string>
+    <string name="zk_add_gold">Add gold item</string>
+    <string name="zk_add_silver">Add silver item</string>
+    <string name="zk_price_unit">Price unit</string>
+    <string name="zk_per_bhori">Per bhori</string>
+    <string name="zk_per_gram">Per gram</string>
+    <string name="zk_gold_price_lbl">Gold price (24 karat)</string>
+    <string name="zk_silver_price_lbl">Silver price (pure)</string>
+    <string name="zk_desc_opt">Description (optional)</string>
+    <string name="zk_weight">Weight</string>
+    <string name="zk_unit_gram">Gram</string>
+    <string name="zk_unit_bhori">Bhori</string>
+    <string name="zk_karat">Karat</string>
+    <string name="zk_k24">24k</string>
+    <string name="zk_k22">22k</string>
+    <string name="zk_k21">21k</string>
+    <string name="zk_k18">18k</string>
+    <string name="zk_custom">Custom</string>
+    <string name="zk_karat_hint">Karat (1–24)</string>
+    <string name="zk_purity" formatted="false">Purity % (100 if unsure, sterling 92.5)</string>
+    <string name="zk_total_assets">Total assets</string>
+    <string name="zk_deductible_debts">Deductible debts</string>
+    <string name="zk_net_zakatable">Net zakatable wealth</string>
+    <string name="zk_due_title">Zakat due</string>
+    <string name="zk_your_net">Your net wealth</string>
+    <string name="zk_breakdown">Breakdown</string>
+    <string name="zk_less_debts">Less: debts</string>
+    <string name="zk_prices_used">Prices used</string>
+    <string name="zk_gold_per_bhori">Gold (24k) per bhori</string>
+    <string name="zk_silver_per_bhori">Silver per bhori</string>
+    <string name="zk_gold_nisab_row">Gold nisab (7.5 bhori)</string>
+    <string name="zk_silver_nisab_row">Silver nisab (52.5 bhori)</string>
+    <string name="zk_save">Save</string>
+    <string name="zk_share">Share</string>
+    <string name="zk_pdf">PDF</string>
+    <string name="zk_edit">Edit</string>
+    <string name="zk_share_title">Zakat calculation</string>
+    <string name="zk_due_formula_fmt">2.5%% × %1$s</string>
+    <string name="zk_below_nisab">Net wealth is below the nisab, so zakat is not due</string>
+    <string name="zk_no_wealth">No zakatable wealth after deducting debts</string>
+    <string name="zk_diff_more_fmt">%1$s above the nisab.</string>
+    <string name="zk_diff_less_fmt">%1$s below the nisab.</string>
+    <string name="zk_unverified" formatted="false">The nisab was not checked. Choose a gold or silver standard and enter its price to compare with the nisab; 2.5% of the net wealth is shown here.</string>
+    <string name="zk_nisab_row_fmt">Nisab · %1$s standard</string>
+    <string name="zk_footer_fmt">Standard: %1$s · Rate 2.5%% · Current market value</string>
+    <string name="zk_footer_none">Not chosen</string>
+    <string name="zk_pure_gold_fmt">%1$s pure gold (%2$s bhori)</string>
+    <string name="zk_pure_silver_fmt">%1$s pure silver (%2$s bhori)</string>
+    <string name="zk_pure_total_fmt">%1$s = %2$s pure</string>
+    <string name="zk_gold_item_fmt">%1$s · %2$s karat</string>
+    <string name="zk_silver_item_fmt">%1$s · %2$s%%</string>
+    <string name="zk_share_head_fmt">Zakat calculation · %1$s</string>
+    <string name="zk_share_due_fmt">Zakat due: %1$s</string>
+    <string name="zk_share_net_fmt">Net wealth: %1$s</string>
+    <string name="zk_need_gold_price">Enter the gold price</string>
+    <string name="zk_need_silver_price">Enter the silver price</string>
+    <string name="zk_need_nisab_price_fmt">Enter the %1$s price to find the nisab</string>
+    <string name="zk_need_assets">Enter an amount for some asset first</string>
+    <string name="zk_already_saved">Already saved</string>
+    <string name="zk_saved">Saved</string>
+
+    <!-- Quran search (step 4) -->
+    <string name="sx_h_para">Para</string>
+    <string name="sx_h_para_surahs">Surahs in this para</string>
+    <string name="sx_h_random">Any ayah</string>
+    <string name="sx_h_today">Ayah of the day</string>
+    <string name="sx_h_lastread">Last read</string>
+    <string name="sx_h_bookmark">Bookmarks</string>
+    <string name="sx_h_sajda">Ayahs of sajdah (14 in the Hanafi view)</string>
+    <string name="sx_h_madani">Madani surahs</string>
+    <string name="sx_h_makki">Makki surahs</string>
+    <string name="sx_h_biggest">Longest surah</string>
+    <string name="sx_h_smallest">Shortest surah</string>
+    <string name="sx_h_first">First surah</string>
+    <string name="sx_h_lastsurah">Last surah</string>
+    <string name="sx_h_with_n_fmt">Surahs with %s ayahs</string>
+    <string name="sx_none_with_n">No surah has this number of ayahs</string>
+    <string name="sx_h_ayah_n_fmt">Ayah %s</string>
+    <string name="sx_err_para_range">Para must be between 1 and 30</string>
+    <string name="sx_h_surah">Surah</string>
+    <string name="sx_h_ayah">Ayah</string>
+    <string name="sx_h_quran_n_fmt">Quran ayah number %s</string>
+    <string name="sx_err_surah_range">Surah must be between 1 and 114</string>
+    <string name="sx_err_surah_no_range">Surah number must be between 1 and 114</string>
+    <string name="sx_h_baqarah_last2">Last 2 ayahs of Al-Baqarah</string>
+    <string name="sx_h_arabic_match">Match in Arabic words / letters</string>
+    <string name="sx_h_sound_match">Match by Arabic sound (approximate)</string>
+    <string name="sx_fuzzy_fmt">“%1$s” was not found in the translation, searched close words instead: %2$s</string>
+    <string name="sx_h_en_match">Match in the English translation</string>
+    <string name="sx_h_bn_match">Match in the Bengali translation</string>
+    <string name="sx_h_partial">Partial match (not all words matched)</string>
+    <string name="sx_no_more_fmt">%1$s has %2$s ayahs</string>
+    <string name="sx_madani">Madani</string>
+    <string name="sx_makki">Makki</string>
+    <string name="sx_para_fmt">Para %s</string>
+    <string name="sx_start_fmt">Starts: %1$s · Ayah %2$s</string>
+    <string name="sx_saved_ayah">Saved ayah</string>
+    <string name="sx_ref_fmt">%1$s · Ayah %2$s</string>
+    <string name="sx_more_left_fmt">Show more (%s left)</string>
+    <string name="sx_topic_more_fmt">See more (%s)</string>
+    <string name="sx_w_matched_fmt">Matches: %s</string>
+    <string name="sx_w_total_fmt">Distinct words: %1$s · times used: %2$s</string>
+    <string name="sx_w_row_fmt">Used %1$s× · ayahs: %2$s</string>
+    <string name="sx_t_specific">Be more specific:</string>
+    <string name="sx_t_did_you_mean">Did you mean:</string>
+    <string name="sx_t_related">Related topics:</string>
+    <string name="sx_t_picked_fmt">%s selected</string>
+    <string name="sx_t_auto_fmt">%s automatic</string>
+    <string name="sx_t_possible">Possibly related ayahs (automatic selection)</string>
+    <string name="sx_t_more_topics">More topics:</string>
+    <plurals name="sx_ayahs">
+        <item quantity="one">%s ayah</item>
+        <item quantity="other">%s ayahs</item>
+    </plurals>
+    <plurals name="sx_ayahs_t">
+        <item quantity="one">%s ayah</item>
+        <item quantity="other">%s ayahs</item>
+    </plurals>
+    <plurals name="sx_h_last_n">
+        <item quantity="one">Last %s ayah</item>
+        <item quantity="other">Last %s ayahs</item>
+    </plurals>
+    <string-array name="juz_names">
+        <item>Alif Lam Mim</item>
+        <item>Sayaqul</item>
+        <item>Tilkar Rusul</item>
+        <item>Lan Tanalu</item>
+        <item>Wal Muhsanat</item>
+        <item>La Yuhibbullah</item>
+        <item>Wa Iza Samiu</item>
+        <item>Wa Law Annana</item>
+        <item>Qalal Mala\'u</item>
+        <item>Wa\'lamu</item>
+        <item>Ya\'taziruna</item>
+        <item>Wa Ma Min Dabbah</item>
+        <item>Wa Ma Ubarri\'u</item>
+        <item>Rubama</item>
+        <item>Subhanalladhi</item>
+        <item>Qal Alam</item>
+        <item>Iqtaraba</item>
+        <item>Qad Aflaha</item>
+        <item>Wa Qalalladhina</item>
+        <item>A\'man Khalaq</item>
+        <item>Utlu Ma Uhiya</item>
+        <item>Wa Man Yaqnut</item>
+        <item>Wa Mali</item>
+        <item>Fa Man Azlam</item>
+        <item>Ilayhi Yuraddu</item>
+        <item>Ha Mim</item>
+        <item>Qala Fa Ma Khatbukum</item>
+        <item>Qad Sami\'allah</item>
+        <item>Tabarakalladhi</item>
+        <item>Amma</item>
+    </string-array>
+
+    <!-- 99 Names (step 6) -->
+    <string name="nm_toast_unmarked">Learned mark removed</string>
+    <string name="nm_toast_marked">Marked as learned</string>
+    <string name="nm_toast_none">No name is marked as learned</string>
+    <string name="nm_toast_cleared">All marks cleared</string>
+    <string name="nm_count_fmt">%1$s/%2$s learned</string>
+    <string name="nm_showing_fmt">%s shown</string>
+</resources>
