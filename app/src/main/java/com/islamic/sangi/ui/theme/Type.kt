@@ -1,3 +1,4 @@
+@file:OptIn(androidx.compose.ui.text.ExperimentalTextApi::class)
 package com.islamic.sangi.ui.theme
 
 import androidx.compose.material3.Typography
